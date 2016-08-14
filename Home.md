@@ -1,12 +1,6 @@
-# Online splash-ng
+# Online splash-ng (Glowing Fortnight)
 
-This is splash rewrite
-
-## Todo
-- [ ] API Endpoints
-- [ ] Slack invite
-- [ ] Profitt
-- [x] Pomfritt
+The next generation of the Online splash page!
 
 ## Thoughts and tech
 
